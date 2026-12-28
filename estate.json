@@ -1,29 +1,29 @@
 {
- "generated": "2026-12-28T06:15:01.697553+00:00",
+ "generated": "2026-12-28T06:20:01.485763+00:00",
  "source": "regenesis_estate_health.py on VPS (non-invasive)",
  "systems": {
   "pod_booking": {
    "label": "Pod Booking bot",
    "status": "up",
    "detail": "systemd regenesis-pod-booking active",
-   "as_of": "2026-12-28T06:15:01.697553+00:00"
+   "as_of": "2026-12-28T06:20:01.485763+00:00"
   },
   "pod_readiness": {
    "label": "Pod pre-visit readiness",
    "status": "up",
-   "detail": "cron */10 scheduled; state written 5 min ago",
+   "detail": "cron */10 scheduled; state written 10 min ago",
    "as_of": "2026-12-28T06:10:03.071570+00:00"
   },
   "leads_poller": {
    "label": "Leads reconnect poller",
    "status": "up",
    "detail": "last run 5 min ago",
-   "as_of": "2026-12-28T06:10:05.191532+00:00"
+   "as_of": "2026-12-28T06:15:03.994272+00:00"
   },
   "sop_pipeline": {
    "label": "SOP single-source rebuild",
    "status": "up",
-   "detail": "last run 15 min ago",
+   "detail": "last run 20 min ago",
    "as_of": "2026-12-28T06:00:25.441766+00:00"
   },
   "erp": {
